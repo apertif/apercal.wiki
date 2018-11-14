@@ -1,1 +1,4 @@
-Welcome to the apercal wiki!
+Welcome to the AperCal wiki!
+
+## Contents
+Pipeline overview
