@@ -1,0 +1,30 @@
+Apercal comes a default config file (`default.cfg`). Current practice is to copy this file and make changes to the config file. This has some problems when the layout of the config file changes. It is possible, and preferable, to always run apercal with the default config file.
+
+To run one step of the pipeline:
+```
+from apercal.modules import preflag
+
+p = preflag()
+p.basedir = '/data/dijkema/apertif/181211/'
+p.fluxcal = '3C295.MS'
+p.target = 'NGC807.MS'
+p.polcal = '3C138.MS'
+```
+
+To run all steps of the pipeline (or at least all parts that currently work), there is a convenience function that does this for you:
+```
+import apercal.pipeline
+
+taskid_fluxcal = 181201004
+taskid_target = 181201005
+taskid_polcal = 181201006
+beamlist_target = list(range(40))
+beamlist_fluxcal = [0]
+beamlist_polcal = [0]
+name_fluxcal = '3C295'
+name_polcal = '3C138'
+name_target = 'NGC807'
+apercal.pipeline.start_pipeline((taskid_fluxcal, name_fluxcal, beamlist_fluxcal),
+                                (taskid_polcal, name_polcal, beamlist_polcal),
+                                (taskid_target, name_target, beamlist_target))
+```
