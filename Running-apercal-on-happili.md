@@ -1,3 +1,18 @@
+## Setting up environment
+On happili, the following environment setup should work:
+```
+source /home/apercal/pipeline/bin/activate
+source /home/apercal/atnf_miriad/miriad/MIRRC.sh
+export PATH="$PATH:/home/apercal/casa-release-4.7.0-1-el7/bin"
+```
+This will run the apercal version installed in the virtualenv `/users/apercal/`. This should be the most recent release. You can check this in the log, or by typing
+```
+python -c 'import apercal; print(apercal.__version__); print(apercal.__file__)'
+```
+Note that you need to run python from a directory that does not contain an apercal subdirectory (so not your homedirectory), because then python will prefer to run the apercal installed there.
+
+## Running without config file
+
 Apercal comes a default config file (`default.cfg`). Current practice is to copy this file and make changes to the config file. This has some problems when the layout of the config file changes. It is possible, and preferable, to always run apercal with the default config file.
 
 To run one step of the pipeline:
