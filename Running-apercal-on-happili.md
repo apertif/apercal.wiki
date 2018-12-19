@@ -17,7 +17,7 @@ Apercal comes a default config file (`default.cfg`). Current practice is to copy
 
 To run one step of the pipeline:
 ```
-from apercal.modules import preflag
+from apercal.modules.preflag import preflag
 
 p = preflag()
 p.basedir = '/data/dijkema/apertif/181211/'
