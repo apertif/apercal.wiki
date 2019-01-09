@@ -26,7 +26,7 @@ p.target = 'NGC807.MS'
 p.polcal = '3C138.MS'
 ```
 
-To run all steps of the pipeline (or at least all parts that currently work), there is a convenience function that does this for you:
+To run all steps of the pipeline (or at least all parts that currently work), there is a convenience function `start_apercal_pipeline` that does this for you. Note however that the function signature may change (and we may forget to update this wiki).
 ```
 import apercal.pipeline
 
