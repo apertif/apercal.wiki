@@ -13,7 +13,7 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 ## 2. Preflag (`preflag.py`)
 **Goal:** Apply known flags and conduct automatic flagging \
 **Input:** *.MS data products, in directory structure \
-**Output:** *.MS data products, *.flagversions separately (?)
+**Output:** *.MS data products (_changed in place_), *.flagversions separately (?)
 
 1. Flag data where antennas are shadowed (`preflag.shadow`)
 2. Flag subband edges, specifically channels 0-1 and 63-64 (`preflag.edges`)
@@ -32,7 +32,7 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 ## 3. Crosscal (`ccal.py`)
 **Goal:** Calibrate the data using calibrator observation.
 **Input:** Flagged MS for calibrators, Flagged MS for target.
-**Output:** Calibrated MS, calibration tables (*.Df, *.Kcross, *.Xf, *.Bscan, *.G0ph, *.G1ap, *.K)
+**Output:** Calibrated MS (_changed in place_), calibration tables (*.Df, *.Kcross, *.Xf, *.Bscan, *.G0ph, *.G1ap, *.K)
 
 ## 4. Selfcal (`scal.py`)
 **Goal:** Self-calibrate the visibilities.
