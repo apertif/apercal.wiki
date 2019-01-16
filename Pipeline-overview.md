@@ -36,9 +36,12 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 
 ## 4. Convert (`convert.py`)
 **Goal:** Convert between CASA/Miriad/other formats.
+**Input:** Calibrated MS
+**Output:** Mir files
 
 ## 5. Selfcal (`scal.py`)
 **Goal:** Self-calibrate the visibilities.
+**Input:** Mir files
 
 ## 6. Continuum (`continuum.py`)
 **Goal:** Deconvolve and clean the data to produce continuum images.
