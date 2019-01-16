@@ -34,23 +34,23 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 **Input:** Flagged MS for calibrators, Flagged MS for target.  
 **Output:** Calibrated MS (_changed in place_), calibration tables (*.Df, *.Kcross, *.Xf, *.Bscan, *.G0ph, *.G1ap, *.K)
 
-## 4. Selfcal (`scal.py`)
+## 4. Convert (`convert.py`)
+**Goal:** Convert between CASA/Miriad/other formats.
+
+## 5. Selfcal (`scal.py`)
 **Goal:** Self-calibrate the visibilities.
 
-## 5. Continuum (`continuum.py`)
+## 6. Continuum (`continuum.py`)
 **Goal:** Deconvolve and clean the data to produce continuum images.
 
-## 6. Line (`line_parallel.py`)
+## 7. Line (`line_parallel.py`)
 **Goal:** Produce a continuum-subtracted line emission cube.
 
-## 7. Polarisation (`polarisation.py`)
+## 8. Polarisation (`polarisation.py`)
 **Goal:** Generate Stokes Q,U,V continuum images. 
 
-## 8. Mosaic (`mosaic.py`)
+## 9. Mosaic (`mosaic.py`)
 **Goal:** Mosaic data from different beams into one large field.
 
-## 9. Transfer (`transfer.py`)
+## 10. Transfer (`transfer.py`)
 **Goal:** Prepare and transfer final data products to ALTA.
-
-## 10. Convert (`convert.py`)
-**Goal:** Convert between CASA/Miriad/other formats.
