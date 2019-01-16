@@ -30,8 +30,8 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 * AOflagging on data-set (`preflag.aoflagger_flag`)
 
 ## 3. Crosscal (`ccal.py`)
-**Goal:** Calibrate the data using calibrator observation.
-**Input:** Flagged MS for calibrators, Flagged MS for target.
+**Goal:** Calibrate the data using calibrator observation.  
+**Input:** Flagged MS for calibrators, Flagged MS for target.  
 **Output:** Calibrated MS (_changed in place_), calibration tables (*.Df, *.Kcross, *.Xf, *.Bscan, *.G0ph, *.G1ap, *.K)
 
 ## 4. Selfcal (`scal.py`)
