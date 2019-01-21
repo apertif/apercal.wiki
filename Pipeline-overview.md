@@ -34,6 +34,16 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 **Input:** Flagged MS for calibrators, Flagged MS for target.  
 **Output:** Calibrated MS (_changed in place_), caltables (*.Df, *.Kcross, *.Xf, *.Bscan, *.G0ph, *.G1ap, *.K)
 
+1. Create TEC correction images/calibration tables (`ccal.TEC`)
+2. Carry out bandpass calibration (`ccal.bandpass`)
+3. Calculate amplitude and phase gains using fluxcal (`ccal.gains`)
+4. Calculate global delay calibrations using fluxcal (`ccal.global_delay`)
+5. Calculate crosshand delays using polcal (`ccal.crosshand_delay`)
+6. Get leakage corrections using fluxcal (`ccal.leakage`)
+7. Calculate polarisation angle corrections using polcal (`ccal.polarisation_angle`)
+8. Apply correction tables to calibrators (`ccal.transfer_to_cal`)
+9. Apply correction tables to target beams (`ccal.transfer_to_target`)
+
 ## 4. Convert (`convert.py`)
 **Goal:** Convert between CASA/Miriad/UVFITS/other formats. \
 **Input:** Calibrated MS \
