@@ -35,9 +35,9 @@ This brief overview of the AperCal pipeline is based on the AperCal specificatio
 **Output:** Calibrated MS (_changed in place_), caltables (*.Df, *.Kcross, *.Xf, *.Bscan, *.G0ph, *.G1ap, *.K)
 
 ## 4. Convert (`convert.py`)
-**Goal:** Convert between CASA/Miriad/other formats. \
+**Goal:** Convert between CASA/Miriad/UVFITS/other formats. \
 **Input:** Calibrated MS \
-**Output:** Mir files
+**Output:** *.UVFITS/*.mir files
 
 ## 5. Selfcal (`scal.py`)
 **Goal:** Self-calibrate the visibilities. \
